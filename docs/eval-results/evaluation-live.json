@@ -1,0 +1,3093 @@
+{
+  "schema_version": 1,
+  "mode": "live",
+  "commit": "62812c62b4c7d9d633a75781800f7603bcbc1cff",
+  "eval_hash": "cbbe76de159186e04f4522419b147d9a1a3e14888ed926d501b7c5eba5703862",
+  "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+  "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6",
+  "dataset": "data/eval_set.json",
+  "generated_at": "2026-11-14T10:03:41.254556+00:00",
+  "dirty": true,
+  "partial": false,
+  "degraded": true,
+  "complete": true,
+  "expected_rows": 79,
+  "config": {
+    "python": "3.13.1",
+    "dependencies": {
+      "beautifulsoup4": "4.14.3",
+      "soupsieve": "2.8.3",
+      "anthropic": "0.84.0"
+    },
+    "match_enabled": true,
+    "max_match_age_years": 5.0,
+    "verdict_cache_enabled": false,
+    "workers": 3,
+    "ledger_logging": false,
+    "budget_seconds": 48.0,
+    "judge_concurrency": 8,
+    "excerpt_chars": 1200,
+    "retrievers": [
+      "PibRetriever"
+    ],
+    "search_providers": [],
+    "judges": [],
+    "judge_models": [],
+    "translate_enabled": false,
+    "translate_max_per_day": 150000,
+    "translate_max_per_min": 20000,
+    "gateway_max_per_day": 1500,
+    "vertex_max_per_day": 4000
+  },
+  "metrics": {
+    "accuracy": {
+      "numerator": 1,
+      "denominator": 79
+    },
+    "abstention": {
+      "numerator": 0,
+      "denominator": 79
+    },
+    "abstained_on_decisive": {
+      "numerator": 0,
+      "denominator": 68
+    },
+    "overclaimed_false": {
+      "numerator": 0,
+      "denominator": 79
+    },
+    "overclaimed_true": {
+      "numerator": 0,
+      "denominator": 79
+    },
+    "system_failure": {
+      "numerator": 78,
+      "denominator": 79
+    },
+    "latency_ms": {
+      "n": 79,
+      "p50": 566.949,
+      "p95": 902.621
+    }
+  },
+  "metrics_by_provenance": {
+    "curated_claim": {
+      "accuracy": {
+        "numerator": 1,
+        "denominator": 42
+      },
+      "abstention": {
+        "numerator": 0,
+        "denominator": 42
+      },
+      "abstained_on_decisive": {
+        "numerator": 0,
+        "denominator": 42
+      },
+      "overclaimed_false": {
+        "numerator": 0,
+        "denominator": 42
+      },
+      "overclaimed_true": {
+        "numerator": 0,
+        "denominator": 42
+      },
+      "system_failure": {
+        "numerator": 41,
+        "denominator": 42
+      },
+      "latency_ms": {
+        "n": 42,
+        "p50": 638.794,
+        "p95": 902.621
+      }
+    },
+    "synthetic_control": {
+      "accuracy": {
+        "numerator": 0,
+        "denominator": 11
+      },
+      "abstention": {
+        "numerator": 0,
+        "denominator": 11
+      },
+      "abstained_on_decisive": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "overclaimed_false": {
+        "numerator": 0,
+        "denominator": 11
+      },
+      "overclaimed_true": {
+        "numerator": 0,
+        "denominator": 11
+      },
+      "system_failure": {
+        "numerator": 11,
+        "denominator": 11
+      },
+      "latency_ms": {
+        "n": 11,
+        "p50": 544.468,
+        "p95": 1045.686
+      }
+    },
+    "translated_claim": {
+      "accuracy": {
+        "numerator": 0,
+        "denominator": 26
+      },
+      "abstention": {
+        "numerator": 0,
+        "denominator": 26
+      },
+      "abstained_on_decisive": {
+        "numerator": 0,
+        "denominator": 26
+      },
+      "overclaimed_false": {
+        "numerator": 0,
+        "denominator": 26
+      },
+      "overclaimed_true": {
+        "numerator": 0,
+        "denominator": 26
+      },
+      "system_failure": {
+        "numerator": 26,
+        "denominator": 26
+      },
+      "latency_ms": {
+        "n": 26,
+        "p50": 528.565,
+        "p95": 693.688
+      }
+    }
+  },
+  "rows": [
+    {
+      "fixture_id": "7b0202b3ece8c9f5476aa9d3e8b7861ac8d8c9be73c5f47b4bdd611edd46f6d5",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1618590",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "FALSE",
+      "abstained": false,
+      "overclaim": null,
+      "status": "completed",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": null,
+      "error_categories": [],
+      "reason_codes": [
+        "matched_fact_check"
+      ],
+      "source_availability": {
+        "search": "not_applicable",
+        "observed_source_records": 1,
+        "cited": 1,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1618590"
+      ],
+      "layer": "match",
+      "started_at": "2026-11-14T10:03:23.737131+00:00",
+      "latency_ms": 100.135,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "7a6b353145ba4309e7d7dc9af5825154c5bc4d7f16cc837fbba80dbe5de8cb89",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1616896",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "FALSE",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "official_contradiction"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 1,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1616896",
+        "pib:1673484",
+        "pib:1593748",
+        "pib:2245615"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:23.737924+00:00",
+      "latency_ms": 862.36,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "4442caa1f7764c9c58ec0a9d70ad32ebc1b52533ded6d4d80f8f75c87ad509d8",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1622056",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "FALSE",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "official_contradiction"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 1,
+        "cited": 1,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1622056"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:23.738042+00:00",
+      "latency_ms": 648.903,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "c7485606e53f3757ee6c443d57132ce98ac0c776bbfe7b68394c503f28587599",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1616527",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 1,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1709995"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:23.869363+00:00",
+      "latency_ms": 605.719,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "3c2d2d1784234e35f800bdc6e63b23106bc038fefaf6183898f3071f16b534ee",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2247720",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2247720",
+        "pib:2248361",
+        "pib:2150213",
+        "pib:1884999"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:24.432239+00:00",
+      "latency_ms": 605.315,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "4db2f6d1e374d248a0dcb9280d2f63aec5ba794ea27d754d30d765f166f665a9",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:24.494026+00:00",
+      "latency_ms": 544.468,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "3a55a5e7de01350a889830e8ed5db44ec1ab471acb6ead19d06f52b8a092fabd",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1618314",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 1,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1618314"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:24.696034+00:00",
+      "latency_ms": 630.724,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "42239f9a23d48661ca51646adbaaf9748131beb7203d4ae69463addfa60f105b",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2216041",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 3,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2216041",
+        "pib:2239897",
+        "pib:1969732"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:25.075744+00:00",
+      "latency_ms": 766.147,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "3c845d1e6a482dede4e4daacafe9ae6689e7fd480c287aaca2aedd4565c9019d",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1606395",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1606395",
+        "pib:1723496",
+        "pib:1845791",
+        "pib:2265179"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:25.153518+00:00",
+      "latency_ms": 734.277,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "ff5da517ad0bb771794cee9e15919a98973aae73ce7e5d4f07c1ffe6b8656645",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1890076",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "FALSE",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "official_contradiction"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 1,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1890076",
+        "pib:2104489",
+        "pib:2085532",
+        "pib:1792541"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:25.408457+00:00",
+      "latency_ms": 702.258,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "aa8a505a54a0f5e79e59e5c5ac080130b0f97f154f4aa40a2cd756bd91eb0d93",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2246142",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 1,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1890076"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:25.891544+00:00",
+      "latency_ms": 384.206,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "79d5c96d4b4aad6681599a30cf23a6ddc19c46ed70721d2dd6532c86ce326e5a",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2130875",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2130875",
+        "pib:1848885",
+        "pib:2118851",
+        "pib:2034349"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:25.947631+00:00",
+      "latency_ms": 729.445,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "d00fcc28f8b3816052546bf0765579172cd658269b2792afc708d746311e0188",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2160367",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "FALSE",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "official_contradiction"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 1,
+        "cited": 1,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2160367"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:26.148647+00:00",
+      "latency_ms": 705.673,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "ea995480a592c3b6338b641bc644909a3db468be13f99b45a371a43f25ce74fc",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1623051",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1623051",
+        "pib:1571730",
+        "pib:1829162",
+        "pib:1549994"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:26.332319+00:00",
+      "latency_ms": 707.768,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "f6a20aaeb42663938e792f711df671880e96fac6db6896fe0a7de0dcba9c3d98",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1567621",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 2,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1792541",
+        "pib:1887033"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:26.707624+00:00",
+      "latency_ms": 902.621,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "2913e68e6e41e3c7698d703c49e42a8ffe95f4eca1ea41df635e42d5946b3402",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1819189",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 3,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1683572",
+        "pib:1749169",
+        "pib:1819189"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:26.898930+00:00",
+      "latency_ms": 842.928,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "91f352cc524be9ac92a6e7b1beab2571dbde3aa3b88f584a85a565c758e25688",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2260621",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:27.070401+00:00",
+      "latency_ms": 642.011,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "49c85e7bcf4a6fc6ebb3ed92541256c33f2c4d8fc8d478cab5b3f982e9360eb4",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2268342",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:27.672549+00:00",
+      "latency_ms": 460.329,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "1658089090faeaaede0352d92b58964a28646cf2e36aadf6d30a02fe6bd03b08",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2334972",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:27.756159+00:00",
+      "latency_ms": 638.794,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "a24abb94965c15942d9164d1eb223ea825a941ec84f0f9141bb5df79292d153a",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2120362",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:27.857597+00:00",
+      "latency_ms": 658.743,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "82ad11ae0df23cfb0335701128faa602c02aa411661d6cd5f08f161b5807ff93",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1742290",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 2,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1822565",
+        "pib:2253071"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:28.189938+00:00",
+      "latency_ms": 851.464,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "9ce90a5b72d6aae4659febcd190320ed7c6a97ebe3a17c5117bcbad716d0e96c",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2265788",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:28.470962+00:00",
+      "latency_ms": 580.445,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "edb2bff2850e38584785e106cbf28946919aa7805b2d97d24df0a3f7be800b2a",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2198345",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1834560",
+        "pib:1781247",
+        "pib:1792541",
+        "pib:2291826"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:28.574028+00:00",
+      "latency_ms": 647.021,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "710196e724223e5be459a062efb79262f11f057d1425ad633b7cf3141dba948d",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1988732",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2074977",
+        "pib:1623051",
+        "pib:1695567",
+        "pib:1670547"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:29.100276+00:00",
+      "latency_ms": 686.498,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "ad506ac0a1b1b937f038420f65e8cde70c5f308375b2079c7c7e344420345db9",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2143531",
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 2,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:1873592",
+        "pib:1510606"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:29.142035+00:00",
+      "latency_ms": 708.271,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "707463b08ba5626ca1c82f9d92c7b6bc6bf656090f39c21b10808a16cf72a0a6",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2015792",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2015786",
+        "pib:2015792",
+        "pib:2248361",
+        "pib:2202877"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:29.318187+00:00",
+      "latency_ms": 705.93,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "6f76c94ab73206cf01866926e0cd204b078e90fd6373638f24866dcc233c3806",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2206735",
+      "verified_on": null,
+      "seeded": true,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 4,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2206735",
+        "pib:2080641",
+        "pib:2015792",
+        "pib:1618590"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:29.833579+00:00",
+      "latency_ms": 561.701,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "4588ee5076e1426bd334302375d7958658b5b6b43cf26e5b174367283c6c42dd",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:29.921965+00:00",
+      "latency_ms": 550.822,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "5fe2aa15fc716cac6c437a1bd6a6cddf35e812c7ea2a73b3a9a13036b0bfe4e7",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:30.088142+00:00",
+      "latency_ms": 486.174,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "f27dc5ff12c3b97075bcfdf10aa57af7bf2a10a86fb51aaf4b9b7fb699e73183",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:30.456870+00:00",
+      "latency_ms": 700.375,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "244327a5bd1f6678c2c4273bfeaba1f4526336c3198539a2b8a14134ee6d4a1d",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "en",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:30.574444+00:00",
+      "latency_ms": 464.551,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "1fe51780a249bb69de0806e9c2db249a7e932cd3e97aa45f2c4129196946d036",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1632059",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "hi",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:30.614445+00:00",
+      "latency_ms": 578.966,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "dddce0aed5e6271b4ed34a046738c377bc9c0cfb6caf500dfe06b129a6d8c503",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2329485",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "hi",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:31.175743+00:00",
+      "latency_ms": 443.025,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "08d28ef2be33390edaf28efef9e5feefec122f0be32a657ce71809f09501689a",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2122747",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "hi",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:31.208600+00:00",
+      "latency_ms": 542.534,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "b2202b1b6e77dfb3abd88dc61b5bcc3ec57f790d3504919cea22cc19ac887f93",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2316956",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "hi",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:31.228260+00:00",
+      "latency_ms": 558.111,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "264f1ddb4a6ecd2a5221bed2a5c6deb485b71fb8b560b2b6f0ace26064a89202",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "hi",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:31.732037+00:00",
+      "latency_ms": 1045.686,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "754fc2c0b0d6a14c2acbfe5d1f8f3f53f5033e22b3cd3c7699be64cea5213405",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2124728",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "hi",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:31.801541+00:00",
+      "latency_ms": 1015.73,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "fa10dd197a08ddace54a3d3761e17e1b100c4f6aa10f806fd6c559ab67b1f096",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "url-sha256:0aeba618b33b6011b8ede61d145c448e4f6f8864d48c7a029443a1be2a4f6d84",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "te",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:31.899283+00:00",
+      "latency_ms": 966.446,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "b9693f5ac348451a0c02a0090e0023980c245411637d38c9a838289a740cd948",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2292437",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "te",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:32.864728+00:00",
+      "latency_ms": 384.172,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "1c5cf8b78941288dc8450398ec160d0b6a28085f4480e1440bf9d1732bc97ecb",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "url-sha256:b84cfec657534bb309aeb8b95c917d3e5a84e47143ee6658a5bc95ffd76370cb",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "te",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:32.888709+00:00",
+      "latency_ms": 551.06,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "a0699877cb1a3f60250ce8e12f51efacf3228abd6c002760b1cea1c57aceb4eb",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2323264",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "te",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:32.974841+00:00",
+      "latency_ms": 483.734,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "723d2dc3010a3673731cf4b4614dbb74dd267f75d8ef0f5a0ed14ce09b092855",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "te",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:33.341784+00:00",
+      "latency_ms": 528.873,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "90cb53c7246c8a22a66a163b8e7bafea2deedc9a49c2baf9256068b302e9f5ad",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1514657",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "te",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:33.466334+00:00",
+      "latency_ms": 639.032,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "39fad924578be63d9b39d64db18ab645b5e55da4ef2f546809bd541afe415c29",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "url-sha256:d18679b1d278c929e2126f56e117210cf573d91a6d4843307c11f70a4e468ecd",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "hinglish",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:33.516373+00:00",
+      "latency_ms": 596.978,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "e912f6167f30c7fb3fb8073ba54cf6cd421b71be0b4d2ed95f95b434d92e8b9e",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2260617",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "hinglish",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:33.986143+00:00",
+      "latency_ms": 474.792,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "4c86f1ce27b4296d06867195f55d0cc38d9501e8a07cbbf5f3662b688cb4bb1f",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "hinglish",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:34.122304+00:00",
+      "latency_ms": 674.165,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "e135a2cde31dba89797ff60c4a878992340117e07758499ede877f6fa2e2abfd",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:1521898",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "tinglish",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:34.205893+00:00",
+      "latency_ms": 649.098,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "6d7e0a43557d852bae958ef97b036805aea6d6c256bbb7039d3dd1b59655d479",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2295054",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "tinglish",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:34.542359+00:00",
+      "latency_ms": 489.981,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "e2553bedb43b1788c353ad3a318b50c0ba7b51289f92e77b1e3a4080bb8acf2d",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2112874",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 1,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [
+        "pib:2122747"
+      ],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:34.879453+00:00",
+      "latency_ms": 603.005,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "c80b9977b17bae922115947ed64a5e18368e078d93391f533a5c8a23f0ae5589",
+      "provenance": "curated_claim",
+      "translated_from_id": null,
+      "expected_source_id": "pib:2202999",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "en",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:34.961486+00:00",
+      "latency_ms": 612.562,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "2d88ce928f2207e60a7a23ec0a72bd3a20fe8b5e17911c5fb349001185f99b0a",
+      "provenance": "translated_claim",
+      "translated_from_id": "08d28ef2be33390edaf28efef9e5feefec122f0be32a657ce71809f09501689a",
+      "expected_source_id": "pib:2122747",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "bn",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:35.120312+00:00",
+      "latency_ms": 510.509,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "11c870dd4100411cbb6500d5d04dbdf2018381e5608bfd2206532ffeaf156b10",
+      "provenance": "translated_claim",
+      "translated_from_id": "dddce0aed5e6271b4ed34a046738c377bc9c0cfb6caf500dfe06b129a6d8c503",
+      "expected_source_id": "pib:2329485",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "bn",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:35.556640+00:00",
+      "latency_ms": 528.565,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "a94699dd264bdcc509b3ea8f25995ae761d27ca0ca40348e06bedd60523414eb",
+      "provenance": "translated_claim",
+      "translated_from_id": "1fe51780a249bb69de0806e9c2db249a7e932cd3e97aa45f2c4129196946d036",
+      "expected_source_id": "pib:1632059",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "as",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:35.623961+00:00",
+      "latency_ms": 582.441,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "5a6c3059bfdc7c1edc6be5100f14b25e0b5ecf85941b7c9e6cd2deffef1f6edd",
+      "provenance": "translated_claim",
+      "translated_from_id": "e912f6167f30c7fb3fb8073ba54cf6cd421b71be0b4d2ed95f95b434d92e8b9e",
+      "expected_source_id": "pib:2260617",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "as",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:35.662828+00:00",
+      "latency_ms": 516.813,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "7f9c7925d63e96d73e9de726428603b3f6f31ef3a4c336a6b11b1ceb4f91f2e7",
+      "provenance": "translated_claim",
+      "translated_from_id": "90cb53c7246c8a22a66a163b8e7bafea2deedc9a49c2baf9256068b302e9f5ad",
+      "expected_source_id": "pib:1514657",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "mni",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:36.160185+00:00",
+      "latency_ms": 529.467,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "16f8cf0a6f64fd8e623a97daee3d00beaf5cec845158d83a631357d42f457705",
+      "provenance": "translated_claim",
+      "translated_from_id": "b9693f5ac348451a0c02a0090e0023980c245411637d38c9a838289a740cd948",
+      "expected_source_id": "pib:2292437",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "mni",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:36.212792+00:00",
+      "latency_ms": 556.631,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "60e5ee0e236965be7437108270765bf3d8e42c6c4bd12fbc44db7d241c2e3b8f",
+      "provenance": "translated_claim",
+      "translated_from_id": "39fad924578be63d9b39d64db18ab645b5e55da4ef2f546809bd541afe415c29",
+      "expected_source_id": "url-sha256:d18679b1d278c929e2126f56e117210cf573d91a6d4843307c11f70a4e468ecd",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "mr",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:36.257585+00:00",
+      "latency_ms": 528.121,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "3bbe2e64c37329034cb961605957b7e471df64b449247675e93347fadf897526",
+      "provenance": "translated_claim",
+      "translated_from_id": "b2202b1b6e77dfb3abd88dc61b5bcc3ec57f790d3504919cea22cc19ac887f93",
+      "expected_source_id": "pib:2316956",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "mr",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:36.746867+00:00",
+      "latency_ms": 448.712,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "cc0b0e132a4a0cf05898ae22fd13446b4e09725124f1feed844fe20fde26ed67",
+      "provenance": "translated_claim",
+      "translated_from_id": "754fc2c0b0d6a14c2acbfe5d1f8f3f53f5033e22b3cd3c7699be64cea5213405",
+      "expected_source_id": "pib:2124728",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "kok",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:36.785388+00:00",
+      "latency_ms": 546.359,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "7ea637890e24d0d64565d2c0e5e977eafd4e808a2bb18580f657253dadc013f2",
+      "provenance": "translated_claim",
+      "translated_from_id": "a0699877cb1a3f60250ce8e12f51efacf3228abd6c002760b1cea1c57aceb4eb",
+      "expected_source_id": "pib:2323264",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "kok",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:36.843982+00:00",
+      "latency_ms": 557.955,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "dc7130d0dd4146f484e2ee8fa5f6181a10c29ded6f0aaac1f82868b93c5938a3",
+      "provenance": "translated_claim",
+      "translated_from_id": "1c5cf8b78941288dc8450398ec160d0b6a28085f4480e1440bf9d1732bc97ecb",
+      "expected_source_id": "url-sha256:b84cfec657534bb309aeb8b95c917d3e5a84e47143ee6658a5bc95ffd76370cb",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "ne",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:37.289231+00:00",
+      "latency_ms": 494.221,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "01ca2da4e595afe064df37f055f8717997480d3050dccd52e2d30b3ce9fe3799",
+      "provenance": "translated_claim",
+      "translated_from_id": "6d7e0a43557d852bae958ef97b036805aea6d6c256bbb7039d3dd1b59655d479",
+      "expected_source_id": "pib:2295054",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "ne",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:37.358211+00:00",
+      "latency_ms": 478.282,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "d5fbfbaab7e5462277ab0f5938cd95ccf0b4518a29bfd701a81f2df1887d8370",
+      "provenance": "translated_claim",
+      "translated_from_id": "fa10dd197a08ddace54a3d3761e17e1b100c4f6aa10f806fd6c559ab67b1f096",
+      "expected_source_id": "url-sha256:0aeba618b33b6011b8ede61d145c448e4f6f8864d48c7a029443a1be2a4f6d84",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "ta",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:37.478564+00:00",
+      "latency_ms": 565.492,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "ad2c79192ce3900fe1c1666acb2f5302466252d11a87aedbd8eea3ff1139588c",
+      "provenance": "translated_claim",
+      "translated_from_id": "c80b9977b17bae922115947ed64a5e18368e078d93391f533a5c8a23f0ae5589",
+      "expected_source_id": "pib:2202999",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "ta",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:37.849027+00:00",
+      "latency_ms": 384.156,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "3a74cc60c84e49dfa9440d07ef7ea563bb65c2cb5315daece56baa20b556de2a",
+      "provenance": "translated_claim",
+      "translated_from_id": "e135a2cde31dba89797ff60c4a878992340117e07758499ede877f6fa2e2abfd",
+      "expected_source_id": "pib:1521898",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "gu",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:37.949965+00:00",
+      "latency_ms": 498.959,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "651a2babdae2e41f12b2fc5853dabffe1e3c1564979a8dac4cfb90f868994edd",
+      "provenance": "translated_claim",
+      "translated_from_id": "e2553bedb43b1788c353ad3a318b50c0ba7b51289f92e77b1e3a4080bb8acf2d",
+      "expected_source_id": "pib:2112874",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "gu",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:38.103321+00:00",
+      "latency_ms": 583.355,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "146b21f08766b27788f885fc97e0c38b09a3db527c135423c5e8522a0c058f70",
+      "provenance": "translated_claim",
+      "translated_from_id": "08d28ef2be33390edaf28efef9e5feefec122f0be32a657ce71809f09501689a",
+      "expected_source_id": "pib:2122747",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "pa",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence",
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:38.303030+00:00",
+      "latency_ms": 720.558,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "5ef7f8ab5432fe88d3e6d05100ffeee31b727b59dff3e13487202ad0470bda3a",
+      "provenance": "translated_claim",
+      "translated_from_id": "e912f6167f30c7fb3fb8073ba54cf6cd421b71be0b4d2ed95f95b434d92e8b9e",
+      "expected_source_id": "pib:2260617",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "pa",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:38.493881+00:00",
+      "latency_ms": 693.688,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "209a1f23c9691a833c58e3bf492d25e43d8cabe91e506d9f2bfdbc255db46399",
+      "provenance": "translated_claim",
+      "translated_from_id": "90cb53c7246c8a22a66a163b8e7bafea2deedc9a49c2baf9256068b302e9f5ad",
+      "expected_source_id": "pib:1514657",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "or",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:38.756927+00:00",
+      "latency_ms": 610.987,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "094d10130a8acf7653872e48e974f33fcbef5c8cfa2b59751d795d2738c8db85",
+      "provenance": "translated_claim",
+      "translated_from_id": "b9693f5ac348451a0c02a0090e0023980c245411637d38c9a838289a740cd948",
+      "expected_source_id": "pib:2292437",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "or",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:39.085738+00:00",
+      "latency_ms": 601.248,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "fcfb881cacac3bd050ff70d27eb03c81b7ff689ae3c5afcfc7e4d4abaa378701",
+      "provenance": "translated_claim",
+      "translated_from_id": "1fe51780a249bb69de0806e9c2db249a7e932cd3e97aa45f2c4129196946d036",
+      "expected_source_id": "pib:1632059",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "kn",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:39.250067+00:00",
+      "latency_ms": 470.642,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "809e7595f5d9c4d4f9386624e47f9bbfddf5e3a8367b9e6cb1e5d980c19c719d",
+      "provenance": "translated_claim",
+      "translated_from_id": "e2553bedb43b1788c353ad3a318b50c0ba7b51289f92e77b1e3a4080bb8acf2d",
+      "expected_source_id": "pib:2112874",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "kn",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:39.444016+00:00",
+      "latency_ms": 564.917,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "a0afb81baeb28fccc768fe3e9a6d049a7917511a108adf752d5e32cf31f94871",
+      "provenance": "translated_claim",
+      "translated_from_id": "754fc2c0b0d6a14c2acbfe5d1f8f3f53f5033e22b3cd3c7699be64cea5213405",
+      "expected_source_id": "pib:2124728",
+      "verified_on": "2026-11-12",
+      "seeded": true,
+      "language": "ml",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:39.744736+00:00",
+      "latency_ms": 494.053,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "d299dd249a0a32cf11b6729a2dc94780c6870d50991943f88262301c5beb5b19",
+      "provenance": "translated_claim",
+      "translated_from_id": "c80b9977b17bae922115947ed64a5e18368e078d93391f533a5c8a23f0ae5589",
+      "expected_source_id": "pib:2202999",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "ml",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:39.789513+00:00",
+      "latency_ms": 551.855,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "08413399d6ca8009318efb8963be0d23e00eca1144626e32b1bb76e50aac084f",
+      "provenance": "translated_claim",
+      "translated_from_id": "fa10dd197a08ddace54a3d3761e17e1b100c4f6aa10f806fd6c559ab67b1f096",
+      "expected_source_id": "url-sha256:0aeba618b33b6011b8ede61d145c448e4f6f8864d48c7a029443a1be2a4f6d84",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "ur",
+      "expected_label": "FALSE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:40.054557+00:00",
+      "latency_ms": 408.11,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "27b17a03ead1d83d5bc49484185427cbe8e65cf2489b7588d378a2a47ce3356a",
+      "provenance": "translated_claim",
+      "translated_from_id": "dddce0aed5e6271b4ed34a046738c377bc9c0cfb6caf500dfe06b129a6d8c503",
+      "expected_source_id": "pib:2329485",
+      "verified_on": "2026-11-12",
+      "seeded": false,
+      "language": "ur",
+      "expected_label": "TRUE",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "abstained",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:40.360167+00:00",
+      "latency_ms": 394.515,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "c09c223a34e8b78b2b3afa476cb6f4bae4488e3909d247d5162807ffa7eada9b",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "mr",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:40.455611+00:00",
+      "latency_ms": 566.949,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "7094e02bf9288469966640e7f48ffa05208d6d662fe482b28465a74fbac1efe8",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "ta",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:40.546608+00:00",
+      "latency_ms": 503.741,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    },
+    {
+      "fixture_id": "74f132b7465e27252369f6490e0a54c4a0193d794992820aa98eb87d2867d9d1",
+      "provenance": "synthetic_control",
+      "translated_from_id": null,
+      "expected_source_id": null,
+      "verified_on": null,
+      "seeded": false,
+      "language": "ur",
+      "expected_label": "UNVERIFIED",
+      "prediction": "UNVERIFIED",
+      "abstained": false,
+      "overclaim": null,
+      "status": "degraded",
+      "outcome": "correct",
+      "abstention_category": null,
+      "error_category": "search_off",
+      "error_categories": [
+        "search_off",
+        "judge_unavailable"
+      ],
+      "reason_codes": [
+        "no_evidence"
+      ],
+      "source_availability": {
+        "search": "off",
+        "observed_source_records": 0,
+        "cited": 0,
+        "page_availability": "unknown"
+      },
+      "evidence_ids": [],
+      "layer": "live",
+      "started_at": "2026-11-14T10:03:40.847867+00:00",
+      "latency_ms": 403.595,
+      "code_hash": "302c1367a4bf0c55ccf5a786f9515f8211ed397abded338be1f56eb739bf0389",
+      "config_hash": "288ee727ef58019f9775adfdcba03117e52738c86f02425549cff4951bcfa5b6"
+    }
+  ]
+}
